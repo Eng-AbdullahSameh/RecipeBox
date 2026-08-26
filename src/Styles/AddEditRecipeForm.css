@@ -1,0 +1,123 @@
+.recipe-form {
+  max-width: 800px;
+  margin: 0 auto;
+
+  padding: 30px;
+
+  background: #fffaf3;
+
+  border: 1px solid #eadfce;
+  border-radius: 22px;
+
+  box-shadow: 0 10px 30px rgba(91, 66, 47, 0.08);
+}
+
+.recipe-form-group {
+  margin-bottom: 22px;
+}
+
+.recipe-form-group label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #4c3729;
+
+  font-weight: 600;
+}
+
+.recipe-form-group small {
+  display: block;
+
+  margin-top: 6px;
+
+  color: #9a8776;
+}
+
+.recipe-form .form-control,
+.recipe-form .form-select {
+  border: 1px solid #dfd0bd;
+  border-radius: 10px;
+
+  padding: 11px 13px;
+
+  background: #fffdf9;
+  color: #4c3729;
+}
+
+.recipe-form .form-control:focus,
+.recipe-form .form-select:focus {
+  border-color: #a96842;
+
+  box-shadow: 0 0 0 3px rgba(169, 104, 66, 0.12);
+}
+
+.validation-error {
+  margin-top: 6px;
+
+  color: #ff0000;
+
+  font-size: 0.85rem;
+}
+
+.recipe-form-actions {
+  display: flex;
+  gap: 12px;
+
+  margin-top: 30px;
+}
+
+.save-recipe-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  border: none;
+
+  background: #a96842;
+  color: white;
+
+  padding: 11px 20px;
+
+  border-radius: 10px;
+}
+
+.save-recipe-btn:hover {
+  background: #925a39;
+}
+
+.cancel-recipe-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  border: none;
+
+  background: #e8ddcf;
+  color: #634a37;
+
+  padding: 11px 20px;
+
+  border-radius: 10px;
+}
+
+.cancel-recipe-btn:hover {
+  background: #ded0c0;
+  color: #634a37;
+}
+
+@media (max-width: 576px) {
+  .recipe-form {
+    padding: 20px;
+  }
+
+  .recipe-form-actions {
+    flex-direction: column;
+  }
+
+  .save-recipe-btn,
+  .cancel-recipe-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,326 @@
+.recipe-card {
+  background: #fffaf3;
+  border: 1px solid #eadfce;
+  border-radius: 22px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(91, 66, 47, 0.08);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  height: 100%;
+}
+
+.recipe-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(91, 66, 47, 0.13);
+}
+
+
+/* ==========================================
+   TOP ROW
+========================================== */
+
+.recipe-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.recipe-card-badges {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+
+/* ==========================================
+   CATEGORY
+========================================== */
+
+.recipe-category-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 7px 12px;
+
+  border-radius: 999px;
+
+  background: #eee2d1;
+  color: #72543e;
+
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+
+/* ==========================================
+   DIFFICULTY
+========================================== */
+
+.recipe-difficulty-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 7px 12px;
+
+  border-radius: 999px;
+
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.difficulty-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+
+/* Easy */
+
+.difficulty-easy .recipe-difficulty-badge {
+  background: #d4ffde;
+  color: #4f7457;
+}
+
+.difficulty-easy .difficulty-dot {
+  background: #5b9b67;
+}
+
+
+/* Medium */
+
+.difficulty-medium .recipe-difficulty-badge {
+  background: #ffebbe;
+  color: #96702f;
+}
+
+.difficulty-medium .difficulty-dot {
+  background: #c4953d;
+}
+
+
+/* Hard */
+
+.difficulty-hard .recipe-difficulty-badge {
+  background: #ffdacd;
+  color: #995747;
+}
+
+.difficulty-hard .difficulty-dot {
+  background: #b86652;
+}
+
+.favorite-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+
+  padding: 0;
+
+  border: none;
+  border-radius: 50%;
+
+  background: transparent;
+
+  color: #a96842;
+
+  cursor: pointer;
+
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.favorite-button:hover {
+  background-color: #f4e8da;
+  
+
+  transform: scale(1.05);
+}
+
+
+
+/* ==========================================
+   TITLE
+========================================== */
+
+.recipe-card-title {
+  margin: 18px 0 18px;
+
+  color: #4c3729;
+
+  font-size: 1.45rem;
+  font-weight: 700;
+
+  line-height: 1.25;
+}
+
+
+/* ==========================================
+   META INFORMATION
+========================================== */
+
+.recipe-card-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+
+  margin-bottom: 16px;
+}
+
+.recipe-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #806d5c;
+
+  font-size: 0.94rem;
+}
+
+.recipe-meta-item svg {
+  color: #a56d47;
+}
+
+
+/* ==========================================
+   INGREDIENT PREVIEW
+========================================== */
+
+.recipe-card-ingredients {
+  margin: 0 0 24px;
+
+  color: #806d5c;
+
+  font-size: 0.94rem;
+  line-height: 1.65;
+
+  min-height: 50px;
+}
+
+
+/* ==========================================
+   ACTIONS
+========================================== */
+
+.recipe-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-top: auto;
+}
+
+.recipe-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  border: none;
+  border-radius: 11px;
+
+  padding: 10px 15px;
+
+  font-size: 0.92rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.recipe-action-btn:hover {
+  transform: translateY(-2px);
+}
+
+
+/* Timer */
+
+.timer-btn {
+  background: #a96842;
+  color: #ffffff;
+}
+
+.timer-btn:hover {
+  box-shadow: 0 5px 14px rgba(169, 104, 66, 0.25);
+}
+
+
+/* Edit */
+
+.edit-btn {
+  background: #e8ddcf;
+  color: #634a37;
+}
+
+.edit-btn:hover {
+  box-shadow: 0 5px 14px rgba(99, 74, 55, 0.12);
+}
+
+
+/* Delete */
+
+.delete-btn {
+  margin-left: auto;
+
+  background: transparent;
+  color: #a65d50;
+
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+.delete-btn:hover {
+  background: #f6e4df;
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 576px) {
+
+  .recipe-card {
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  .recipe-card-title {
+    font-size: 1.3rem;
+  }
+
+  .recipe-card-meta {
+    gap: 12px;
+  }
+
+  .recipe-card-actions {
+    flex-wrap: wrap;
+  }
+
+  .timer-btn {
+    flex: 1;
+  }
+
+  .edit-btn {
+    flex: 1;
+  }
+
+  .delete-btn {
+    margin-left: 0;
+    width: 100%;
+  }
+}

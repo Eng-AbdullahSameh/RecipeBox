@@ -1,0 +1,441 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --cafe-beige: #cdbda8;
+  --cafe-beige-light: #e7ddcf;
+
+  --cream: #f7f3ec;
+  --cream-dark: #eee7dc;
+
+  --taupe: #a8957e;
+
+  --slate: #4b5664;
+  --slate-light: #68727d;
+
+  --coffee: #302d29;
+  --coffee-light: #625b53;
+
+  --white: #fffdf9;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.recipe-navbar {
+  min-height: 82px;
+
+  background: rgba(244, 236, 221, 0.94);
+
+  border-bottom: 1px solid rgba(168, 149, 126, 0.22);
+
+  box-shadow: 0 4px 5px rgba(75, 64, 52, 0.125);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  z-index: 1000;
+
+  margin-top: 20px;
+
+  margin-inline: auto;
+
+  border-radius: 20px;
+
+  border: 2px solid rgba(168, 149, 126, 0.22);
+}
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.recipe-container {
+  max-width: 1380px;
+
+  padding-left: 35px;
+  padding-right: 35px;
+}
+
+/* =========================================================
+   BRAND
+========================================================= */
+
+.recipe-brand {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  text-decoration: none !important;
+
+  margin-right: 45px;
+}
+
+/* Logo */
+
+.logo-wrapper {
+  width: 53px;
+  height: 53px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  border-radius: 15px;
+
+  background: var(--cream);
+
+  box-shadow: 0 3px 10px rgba(75, 64, 52, 0.08);
+
+  overflow: hidden;
+}
+
+.recipe-logo {
+  width: 43px;
+  height: 43px;
+
+  object-fit: cover;
+
+  display: block;
+}
+
+/* Brand text */
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+
+  line-height: 1;
+
+  font-family: "Caveat", cursive;
+  
+}
+
+.brand-name {
+  color: var(--coffee);
+
+  font-family: "Lobster", sans-serif;
+
+  font-size: 25px;
+  font-weight: 700;
+
+  letter-spacing: -0.7px;
+}
+
+.brand-tagline {
+  margin-top: 6px;
+
+  color: var(--taupe);
+
+  font-size: 9px;
+
+  font-weight: 600;
+
+  letter-spacing: 1.2px;
+
+  text-transform: uppercase;
+}
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+.recipe-nav {
+  align-items: center;
+
+  gap: 4px;
+}
+
+.recipe-nav-link {
+  position: relative;
+
+  padding: 10px 16px !important;
+
+  color: var(--coffee-light) !important;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  border-radius: 10px;
+
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    transform 0.25s ease;
+  text-decoration: none !important;
+}
+
+/* Hover */
+
+.recipe-nav-link:hover {
+  color: var(--slate) !important;
+
+  background: var(--cream);
+
+  transform: translateY(-1px);
+}
+
+/* Active */
+
+.recipe-nav-link.active {
+  color: var(--slate) !important;
+
+  background: var(--cream);
+}
+
+/* Little café-style indicator */
+
+.recipe-nav-link.active::after {
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+  bottom: 3px;
+
+  width: 18px;
+  height: 2px;
+
+  transform: translateX(-50%);
+
+  background: var(--cafe-beige);
+
+  border-radius: 20px;
+}
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.recipe-actions {
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  margin-left: 25px;
+}
+
+/* =========================================================
+   ICON BUTTON
+========================================================= */
+
+.icon-button {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid var(--cream-dark);
+
+  border-radius: 12px;
+
+  background: var(--white);
+
+  color: var(--slate);
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    color 0.25s ease;
+}
+
+.icon-button:hover {
+  background: var(--cream);
+
+  border-color: var(--cafe-beige-light);
+
+  color: var(--coffee);
+
+  transform: translateY(-2px);
+}
+
+.favorite-button-header:hover {
+  color: #7c5d57;
+}
+
+/* =========================================================
+   ADD RECIPE BUTTON
+========================================================= */
+
+.add-recipe {
+  height: 42px;
+
+  display: inline-flex !important;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  padding: 0 18px !important;
+
+  border: none !important;
+
+  border-radius: 12px !important;
+
+  background: var(--slate) !important;
+
+  color: white !important;
+
+  font-size: 13px !important;
+
+  font-weight: 600 !important;
+
+  box-shadow: 0 5px 14px rgba(75, 86, 100, 0.16);
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+
+    text-decoration: none !important;
+}
+
+.add-recipe:hover {
+  background: var(--coffee) !important;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 7px 18px rgba(48, 45, 41, 0.18);
+}
+
+/* =========================================================
+   MOBILE TOGGLE
+========================================================= */
+
+.recipe-toggler {
+  border: 1px solid var(--cream-dark) !important;
+
+  border-radius: 11px !important;
+
+  padding: 7px 9px !important;
+
+  background: var(--cream) !important;
+}
+
+.recipe-toggler:focus {
+  box-shadow: 0 0 0 3px rgba(205, 189, 168, 0.25) !important;
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 991px) {
+  .recipe-container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .recipe-brand {
+    margin-right: 0;
+  }
+
+  .recipe-nav {
+    align-items: stretch;
+
+    margin-top: 18px;
+
+    padding: 10px;
+
+    border-radius: 14px;
+
+    background: var(--cream);
+  }
+
+  .recipe-nav-link {
+    padding: 11px 14px !important;
+  }
+
+  .recipe-nav-link.active::after {
+    display: none;
+  }
+
+  .recipe-actions {
+    margin: 15px 0 5px;
+
+    padding-top: 15px;
+
+    border-top: 1px solid var(--cream-dark);
+  }
+
+  .icon-button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .add-recipe {
+    flex: 1;
+
+    height: 44px;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 576px) {
+  .recipe-navbar {
+    min-height: 72px;
+  }
+
+  .recipe-container {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .logo-wrapper,
+  .recipe-logo {
+    width: 46px;
+    height: 46px;
+  }
+
+  .recipe-brand {
+    gap: 9px;
+  }
+
+  .brand-name {
+    font-size: 21px;
+  }
+
+  .brand-tagline {
+    font-size: 7px;
+
+    letter-spacing: 0.9px;
+  }
+}
+
+/* =========================================================
+   VERY SMALL SCREENS
+========================================================= */
+
+@media (max-width: 380px) {
+  .brand-tagline {
+    display: none;
+  }
+
+  .brand-name {
+    font-size: 20px;
+  }
+
+  .logo-wrapper,
+  .recipe-logo {
+    width: 43px;
+    height: 43px;
+  }
+}
