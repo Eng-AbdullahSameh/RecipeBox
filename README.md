@@ -134,7 +134,7 @@ src/
 
 ### 1. Clone the repository
 
-git clone https://github.com/abdullahsameh10/recipe-box
+git clone https://github.com/Eng-AbdullahSameh/recipe-box
 
 ### 2. Navigate to the project
 
